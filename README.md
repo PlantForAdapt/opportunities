@@ -1,6 +1,7 @@
 # Scholarship oportunities with the PlantForAdapt project
 
 📢 **Two fully funded PhD positions in tropical forest ecology!**
+
 We are recruiting two PhD students to join the PlantForAdapt project, an international research collaboration between Brazil and France addressing key research priorities on native-species planted forests to support resilient Amazonian landscapes in the face of global change. 
 
 Both PhD candidates will be enrolled at the University of Brasília and will conduct research across three study sites in the Brazilian Amazon and French Guiana.
@@ -12,7 +13,8 @@ Full project description and application instructions are available here:
 📅 Application deadline: 28 July 2026 
 
 ----------------------------------------------------------------------
-📢 Duas vagas de doutorado com bolsa integral em ecologia de florestas tropicais! 
+📢 **Duas vagas de doutorado com bolsa integral em ecologia de florestas tropicais!**
+
 Estamos recrutando dois doutorandos para integrar o projeto PlantForAdapt, uma colaboração internacional de pesquisa entre o Brasil e a França que aborda prioridades-chave de pesquisa sobre florestas plantadas com espécies nativas, com o objetivo de promover paisagens amazônicas resilientes diante das mudanças globais. 
 
 Ambos os doutorandos estarão matriculados na Universidade de Brasília e realizarão pesquisas em três locais de estudo na Amazônia brasileira e na Guiana Francesa. 
