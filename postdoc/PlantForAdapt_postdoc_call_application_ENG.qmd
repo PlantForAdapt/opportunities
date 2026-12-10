@@ -1,0 +1,93 @@
+---
+title: "Postdoctoral opportunity – CIRAD (Manaus, Brazil)"
+subtitle: "Topic: Process-based modelling of Amazonian planted forests with native species under climate change with the TROLL forest simulator"
+date-format: "DD MMMM YYYY"
+lang: en
+format:
+  PrettyPDF-pdf:
+    keep-tex: false
+---
+
+## **Context and rationale**
+
+Amazonian forests, and their biodiversity and nature contributions to people, are increasingly threatened by deforestation, degradation and climate change. Planted forests with native species represent an alternative to selective logging in natural forests and to monocultures of exotic species, and can reconcile biodiversity conservation with a diversified supply of wood products. In the face of climate change, increasing the diversity of planted species can improve the resilience of planted forests. This management practice, however, suffers from a lack of knowledge on suitable species, on the effect of species mixtures on productivity and resilience, and on the perceptions and constraints of the stakeholders likely to adopt it.
+
+The postdoctoral position is part of **PlantForAdapt** (<https://plantforadapt.github.io/>), an international (Brazil–France) and interdisciplinary research project that addresses critical research priorities on planted forests in Amazonia. The project will characterise the potential of native species for planted forests (work package 1), study how management choices influence the dynamics and resilience of planted forests (work package 2), and analyse the opportunities and barriers to the adoption of this practice (work package 3). PlantForAdapt builds on long-term tree inventories from experimental planted forests of native species in French Guiana and in the Brazilian Amazon (Belterra, Pará; Fazenda São Nicolau, Mato Grosso), complemented by new measurements of functional traits and wood properties.
+
+## **Objectives and methods**
+
+Within PlantForAdapt, the postdoctoral researcher will lead the **process-based modelling** of work packages 1 and 2, using **TROLL** (<https://sylvainschmitt.github.io/rcontroll/>), a spatially explicit, individual-based forest simulator. TROLL will complement the correlative (hierarchical Bayesian) models developed by the project’s PhD students, bringing the realism and generality needed to simulate forest dynamics under unprecedented future climate conditions and to compare sites. The work will address four main objectives:
+
+- **Calibrating and evaluating TROLL for planted forests** of native Amazonian species, using species functional traits, soil and climate inputs, and tree inventories and fluxes for evaluation (WP1).
+
+- **Projecting the demography of native species and planted forests under future climate**, using statistically downscaled IPCC climate projections under several Shared Socioeconomic Pathways (WP1).
+
+- **Assessing how species diversity shapes planted-forest responses to extreme climate events**, by testing how well current knowledge of species interactions predicts diversity effects, and quantifying the relative importance of the processes involved (WP2).
+
+- **Improving the representation of regeneration and recruitment in TROLL**, building on the project’s field observations of natural regeneration under planted forests (WP2).
+
+The postdoctoral researcher will work closely with the two PhD students of the project (tree performance and resilience - [link](https://github.com/PlantForAdapt/opportunities/blob/main/PlantForAdapt_PhD_call_application_performance_ENG.pdf); natural regeneration - [link](https://github.com/PlantForAdapt/opportunities/blob/main/PlantForAdapt_PhD_call_application_regeneration_ENG.pdf)), with the researchers in charge of functional traits and climate data, and with the TROLL development team. They will also contribute to data curation, to the project’s open and reproducible science practices (version-controlled code shared on GitHub), to the scientific publications of the project, and to knowledge transfer towards forest managers and policy makers.
+
+## **Position setting**
+
+The postdoctoral researcher will be based in **Manaus**, Brazil, at INPA (*Instituto Nacional de Pesquisas da Amazônia*), and will be supervised by:
+
+- **Dr Sylvain Schmitt** (sylvain.schmitt\@cirad.fr), researcher at CIRAD (French agricultural research and international cooperation organisation), hosted at INPA, Manaus
+
+- **Dr Géraldine Derroire** (geraldine.derroire\@cirad.fr), researcher at CIRAD, project coordinator, associated researcher at the University of Brasília
+
+The postdoctoral researcher will be fully integrated into the PlantForAdapt consortium, which is international (Brazil and France, both mainland and French Guiana) and interdisciplinary (tropical ecology, functional ecology, wood science, forestry, modelling, geography and sociology). Fieldwork in Brazil and French Guiana may be considered, depending on the needs of the project and the interests of the candidate.
+
+The position starts on **1 April 2027** for a duration of **2 years** (until 31 March 2029).
+
+## **Funding and conditions**
+
+- **Monthly allowance:** BRL 8,500 per month over 24 months.
+
+- **Research costs:** the costs of the planned research activities are covered by the project.
+
+## **Required qualifications and skills**
+
+- PhD in ecology, forest sciences, environmental modelling or a related field
+
+- Experience in and / or strong motivation for process-based or individual-based modelling of vegetation or forest dynamics is expected
+
+- Strong programming skills in R; experience in C++ and in high-performance computing is an asset
+
+- Knowledge of tropical forest ecology, plant functional traits and/or plant ecophysiology
+
+- Experience with climate data and climate change projections is an asset
+
+- Strong track record of scientific writing and publication
+
+- Ability to work autonomously and within an international, interdisciplinary team
+
+- Good level of written and spoken English; a working level in Portuguese and/or French is an asset
+
+The position is open to any nationality. Non-Brazilian candidates will have to obtain an appropriate Brazilian visa before the start date, with the support of the host team.
+
+## **To apply**
+
+Please send your application as **one single PDF file** to Sylvain Schmitt (sylvain.schmitt\@cirad.fr) and Géraldine Derroire (geraldine.derroire\@cirad.fr) **before 29 January 2027**, in English. The application must include:
+
+1.  a CV including a list of publications,
+
+2.  a cover letter expressing your interest in the position and how your experience relates to its research objectives,
+
+3.  one or two publications representative of your work,
+
+4.  the names and contact information of two to three references.
+
+**Indicative timeline**
+
+- Application deadline: 29 January 2027
+
+- Online interviews with shortlisted candidates: February 2027
+
+- Final decision: end of February 2027
+
+- Administrative preparation and arrival: March 2027
+
+- Start of the position: 1 April 2027
+
+Applications will be reviewed on a rolling basis, and shortlisted candidates may be contacted for an interview before the deadline.
