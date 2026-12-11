@@ -1,0 +1,93 @@
+---
+title: "Oportunidade de pós-doutorado – CIRAD (Manaus, Brasil)"
+subtitle: "Tema: Modelagem baseada em processos de florestas plantadas na Amazônia com espécies nativas no contexto das mudanças climáticas, utilizando o simulador florestal TROLL"
+date-format: "DD MMMM YYYY"
+lang: pt
+format:
+  PrettyPDF-pdf:
+    keep-tex: false
+---
+
+## **Contexto e justificativa**
+
+As florestas amazônicas, bem como sua biodiversidade e as contribuições da natureza para as pessoas, estão cada vez mais ameaçadas pelo desmatamento, pela degradação e pelas mudanças climáticas. As florestas plantadas com espécies nativas representam uma alternativa ao corte seletivo em florestas naturais e às monoculturas de espécies exóticas, podendo conciliar a conservação da biodiversidade com um abastecimento diversificado de produtos madeireiros. Diante das mudanças climáticas, aumentar a diversidade de espécies plantadas pode melhorar a resiliência das florestas plantadas. Essa prática de manejo, no entanto, sofre com a falta de conhecimento sobre espécies adequadas, sobre o efeito das misturas de espécies na produtividade e na resiliência, e sobre as percepções e restrições das partes interessadas que provavelmente a adotarão.
+
+A vaga de pós-doutorado faz parte do **PlantForAdapt** (<https://plantforadapt.github.io/>), um projeto de pesquisa internacional (Brasil–França) e interdisciplinar que aborda prioridades críticas de pesquisa sobre florestas plantadas na Amazônia. O projeto caracterizará o potencial das espécies nativas para florestas plantadas (pacote de trabalho 1), estudará como as escolhas de manejo influenciam a dinâmica e a resiliência das florestas plantadas (pacote de trabalho 2) e analisará as oportunidades e barreiras à adoção dessa prática (pacote de trabalho 3). O PlantForAdapt baseia-se em inventários florestais de longo prazo de florestas plantadas experimentais de espécies nativas na Guiana Francesa e na Amazônia brasileira (Belterra, Pará; Fazenda São Nicolau, Mato Grosso), complementados por novas medições de características funcionais e propriedades da madeira.
+
+## **Objetivos e métodos**
+
+No âmbito do PlantForAdapt, o pesquisador de pós-doutorado liderará a **modelagem baseada em processos** dos pacotes de trabalho 1 e 2, utilizando o **TROLL** (<https://sylvainschmitt.github.io/rcontroll/>), um simulador florestal espacialmente explícito e baseado em indivíduos. O TROLL complementará os modelos correlativos (bayesianos hierárquicos) desenvolvidos pelos doutorandos do projeto, proporcionando o realismo e a generalidade necessários para simular a dinâmica florestal sob condições climáticas futuras sem precedentes e para comparar locais. O trabalho abordará quatro objetivos principais:
+
+- **Calibrar e avaliar o TROLL para florestas plantadas** de espécies nativas da Amazônia, utilizando características funcionais das espécies, dados de solo e clima, além de inventários de árvores e fluxos para avaliação (WP1).
+
+- **Projetar a demografia de espécies nativas e florestas plantadas sob o clima futuro**, utilizando projeções climáticas do IPCC estatisticamente reduzidas em escala, sob várias Trajetórias Socioeconômicas Compartilhadas (WP1).
+
+- **Avaliar como a diversidade de espécies molda as respostas das florestas plantadas a eventos climáticos extremos**, testando até que ponto o conhecimento atual sobre as interações entre espécies prevê os efeitos da diversidade e quantificando a importância relativa dos processos envolvidos (WP2).
+
+- **Aprimorar a representação da regeneração e do recrutamento no TROLL**, com base nas observações de campo do projeto sobre a regeneração natural em florestas plantadas (WP2).
+
+O pesquisador de pós-doutorado trabalhará em estreita colaboração com os dois doutorandos do projeto (desempenho e resiliência das árvores - [link](https://github.com/PlantForAdapt/opportunities/blob/main/PlantForAdapt_PhD_call_application_performance_ENG.pdf); regeneração natural – [link](https://github.com/PlantForAdapt/opportunities/blob/main/PlantForAdapt_PhD_call_application_regeneration_ENG.pdf)), com os pesquisadores responsáveis por características funcionais e dados climáticos e com a equipe de desenvolvimento do TROLL. Eles também contribuirão para a curadoria de dados, para as práticas científicas abertas e reproduzíveis do projeto (código com controle de versão compartilhado no GitHub), para as publicações científicas do projeto e para a transferência de conhecimento para gestores florestais e formuladores de políticas.
+
+## **Descrição do cargo**
+
+O pesquisador pós-doutorado ficará baseado em **Manaus**, Brasil, no INPA (*Instituto Nacional de Pesquisas da Amazônia*), e será supervisionado por:
+
+- **Dr. Sylvain Schmitt** (sylvain.schmitt\@cirad.fr), pesquisador do CIRAD (organização francesa de pesquisa agrícola e cooperação internacional), vinculado ao INPA, em Manaus
+
+- **Dra. Géraldine Derroire** (geraldine.derroire\@cirad.fr), pesquisadora do CIRAD, coordenadora do projeto e pesquisadora associada da Universidade de Brasília
+
+O pesquisador de pós-doutorado estará totalmente integrado ao consórcio PlantForAdapt, que é internacional (Brasil e França, tanto no continente quanto na Guiana Francesa) e interdisciplinar (ecologia tropical, ecologia funcional, ciência da madeira, silvicultura, modelagem, geografia e sociologia). Trabalhos de campo no Brasil e na Guiana Francesa poderão ser considerados, dependendo das necessidades do projeto e dos interesses do candidato.
+
+O cargo tem início em **1º de abril de 2027**, com duração de **2 anos** (até 31 de março de 2029).
+
+## **Financiamento e condições**
+
+- **Remuneração mensal:** R\$ 8.500 por mês durante 24 meses.
+
+- **Custos de pesquisa:** os custos das atividades de pesquisa planejadas são cobertos pelo projeto.
+
+## **Qualificações e habilidades exigidas**
+
+- Doutorado em ecologia, ciências florestais, modelagem ambiental ou área relacionada
+
+- Espera-se experiência e/ou forte motivação para modelagem baseada em processos ou em indivíduos da vegetação ou da dinâmica florestal
+
+- Sólidas habilidades de programação em R; experiência em C++ e em computação de alto desempenho é um diferencial
+
+- Conhecimento de ecologia de florestas tropicais, características funcionais das plantas e/ou ecofisiologia vegetal
+
+- Experiência com dados climáticos e projeções de mudanças climáticas é um diferencial
+
+- Sólido histórico de redação científica e publicações
+
+- Capacidade de trabalhar de forma autônoma e em uma equipe internacional e interdisciplinar
+
+- Bom nível de inglês escrito e falado; nível prático de português e/ou francês é uma vantagem
+
+A vaga está aberta a candidatos de qualquer nacionalidade. Candidatos não brasileiros deverão obter o visto brasileiro adequado antes da data de início, com o apoio da equipe anfitriã.
+
+## **Para se candidatar**
+
+Envie sua candidatura em **um único arquivo PDF** para Sylvain Schmitt (sylvain.schmitt\@cirad.fr) e Géraldine Derroire (geraldine.derroire\@cirad.fr) **até 29 de janeiro de 2027**, em inglês. A candidatura deve incluir:
+
+1.  um currículo incluindo uma lista de publicações,
+
+2.  uma carta de apresentação expressando seu interesse na vaga e explicando como sua experiência se relaciona com os objetivos de pesquisa do projeto,
+
+3.  uma ou duas publicações representativas de seu trabalho,
+
+4.  os nomes e informações de contato de duas a três referências.
+
+**Cronograma indicativo**
+
+- Prazo final para candidatura: 29 de janeiro de 2027
+
+- Entrevistas on-line com os candidatos pré-selecionados: fevereiro de 2027
+
+- Decisão final: final de fevereiro de 2027
+
+- Trâmites administrativos e chegada: março de 2027
+
+- Início do cargo: 1º de abril de 2027
+
+As inscrições serão analisadas continuamente, e os candidatos pré-selecionados poderão ser contatados para uma entrevista antes do prazo final.
