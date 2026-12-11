@@ -1,2 +1,3 @@
+- 20261211: postdoc emails, socials, & whatsapp
 - 20261211: postdoc offer draft in portuguese
 - 20261210: postdoc offer draft in english
