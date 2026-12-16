@@ -14,7 +14,7 @@ Le ou la postdoc calibrera TROLL pour les plantations d'espèces natives, projet
 
 ⏰ Date limite : 29 janvier 2027 (examen au fil de l'eau ; candidature en anglais)
 
-🔗 Offre complète : https://github.com/PlantForAdapt/opportunities/blob/main/PlantForAdapt_postdoc_call_application_EN.pdf
+🔗 Offre complète : [https://github.com/PlantForAdapt/opportunities/blob/main/PlantForAdapt_postdoc_call_application_EN.pdf](https://github.com/PlantForAdapt/opportunities/blob/main/postdoc/PlantForAdapt_postdoc_call_application_EN.pdf)
 🌐 https://plantforadapt.github.io/
 
 Merci de partager autour de vous ! 🙏
