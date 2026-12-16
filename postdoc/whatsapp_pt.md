@@ -18,7 +18,7 @@ O projeto *PlantForAdapt* (CIRAD, Brasil–França) está selecionando um(a) pes
 
 📩 Candidaturas (em inglês, PDF único) para sylvain.schmitt@cirad.fr e geraldine.derroire@cirad.fr
 
-🔗 Edital completo: [https://github.com/PlantForAdapt/opportunities/blob/main/PlantForAdapt_postdoc_call_application_PT.pdf](https://github.com/PlantForAdapt/opportunities/blob/main/postdoc/PlantForAdapt_postdoc_call_application_EN.pdf)
+🔗 Edital completo: [https://github.com/PlantForAdapt/opportunities/blob/main/PlantForAdapt_postdoc_call_application_PT.pdf](https://github.com/PlantForAdapt/opportunities/blob/main/postdoc/PlantForAdapt_postdoc_call_application_PT.pdf)
 
 🌐 Projeto: https://plantforadapt.github.io/
 
